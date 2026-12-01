@@ -47,7 +47,7 @@ My research bridges **multimodal deep learning, Bayesian uncertainty calibration
 - 📊 **[Telecom Churn AI](https://github.com/achotanibhavikoffice-ui/telecom)** — *Customer Churn Prediction & SHAP Interpretability Dashboard* (`Python, XGBoost, Scikit-learn, SHAP, Streamlit, Plotly`)
   - Trained and optimized an **XGBoost** classification pipeline on 7,000+ telecom subscriber records, achieving **84.2% ROC-AUC** and **82% F1-score** in flagging high-risk churn.
   - Integrated **SHAP (SHapley Additive exPlanations)** tree interpretability into the inference pipeline (attributing month-to-month contracts **+32.4%** risk contribution) inside a 4-tab Streamlit & Plotly analytics dashboard.
-  - 🚀 **Live Interactive Demo:** [Hugging Face Spaces](https://huggingface.co/spaces/achotanibhavikoffice-ui/churn-predictor-demo)
+  - 🚀 **Live Interactive Demo:** [Hugging Face Spaces](https://huggingface.co/spaces/achotanibhavikoffice-ui/telecom-churn-demo)
 
 - 🛡️ **[InsureChain](https://github.com/achotanibhavikoffice-ui/InsureChain)** — *Decentralized Zero-Knowledge Insurance Underwriting Protocol* (`Solidity, Circom ZK-SNARKs, Groth16, Hardhat, Node.js, MongoDB`)
   - Engineered a decentralized insurance underwriting protocol with **Circom Groth16 ZK-SNARKs** (**<1.5s client-side witness & proof generation**), enabling policyholders to prove coverage eligibility without exposing sensitive medical records on-chain.

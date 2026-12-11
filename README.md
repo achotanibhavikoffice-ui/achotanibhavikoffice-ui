@@ -4,7 +4,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Bhavik%20Achotani-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ixNYTuQAAAAJ&hl=en)
 [![Portfolio](https://img.shields.io/badge/Portfolio-achotanibhavikoffice--ui.github.io-2563EB?logo=googlechrome&logoColor=white)](https://achotanibhavikoffice-ui.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhavik--achotani-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavik-achotani-94b4b4353)
-[![Elsevier Q1 Scopus](https://img.shields.io/badge/Elsevier%20Q1%20Scopus-3%20Manuscripts%20Under%20Review-FF6C00)](https://achotanibhavikoffice-ui.github.io/#publications)
+[![Scopus Q1/Q2](https://img.shields.io/badge/Scopus%20Q1%2FQ2-3%20Manuscripts%20Under%20Review-FF6C00)](https://achotanibhavikoffice-ui.github.io/#publications)
 [![Zenodo](https://img.shields.io/badge/Zenodo-DOI%2010.5281%2Fzenodo.24046115-024dad)](https://doi.org/10.5281/zenodo.24046115)
 [![SSRN](https://img.shields.io/badge/SSRN-Preprints%207670799%20%7C%207670718-1D4ED8)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799)
 
@@ -20,7 +20,7 @@ My research bridges **multimodal deep learning, Bayesian uncertainty calibration
 | :--- | :--- | :--- | :--- | :--- |
 | **NeuroSeg:** *A Bi-Hemispheric Spectral-Attention U-Net Workspace with Signed Distance Boundary Supervision, Bayesian Uncertainty Calibration, and Cross-Modal Neuro-Hematology Fusion* | *Engineering Applications of Artificial Intelligence* (Elsevier, Q1 Scopus) | **`EAAI-26-38523`** (`Submitted to Journal`) | [Zenodo: 24046115](https://doi.org/10.5281/zenodo.24046115) | [GitHub](https://github.com/achotanibhavikoffice-ui/NeuroSeg) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/neuroseg-demo) |
 | **DhanSathi:** *Equitable Offline-First Multilingual Access via Hybrid Retrieval-Augmented Generation, Deterministic Welfare Gating, and Clock-Skew-Bounded Synchronization* | *Universal Access in the Information Society* (Springer Nature, Q2 Scopus, SCIE/SSCI) | **`0c5f321c-8961-4eed-a773-cb755e18acbb`** (`Submitted / Technical Check`) | [SSRN: 7670799](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799) | [GitHub](https://github.com/achotanibhavikoffice-ui/Dhansathi) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/dhansathi) |
-| **Quantx:** *An NSE Equity Paper-Trading Workspace with Boundary-Enforced Market Data, Depth-Based Local Order Matching, and Transactional SafePoint Recovery* | *Computers and Electrical Engineering* (Elsevier, Q1 Scopus) | **`COMPELECENG-D-26-12126`** (`With Editor`) | [SSRN: 7670718](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670718) | [GitHub](https://github.com/achotanibhavikoffice-ui/Paper_trade) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/quantx-demo) |
+| **Quantx:** *An NSE Equity Paper-Trading Workspace with Boundary-Enforced Market Data, Depth-Based Local Order Matching, and Transactional SafePoint Recovery* | *Computers and Electrical Engineering* (Elsevier, Q1 Scopus) | **`COMPELECENG-D-26-12126`** (`Under Review`) | [SSRN: 7670718](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670718) | [GitHub](https://github.com/achotanibhavikoffice-ui/Paper_trade) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/quantx-demo) |
 
 ---
 
@@ -60,10 +60,10 @@ My research bridges **multimodal deep learning, Bayesian uncertainty calibration
 
 - **Thadomal Shahani Engineering College (University of Mumbai)** — *B.E. in Information Technology* (`Expected May 2027`)
   - **CGPA:** `8.08 / 10.0` (First Class with Distinction) · **Academic Standing:** `100% Course Clearance (Zero Backlogs)`
+- **Indian Institute of Computing and Technology (IICT)** — *AI & Machine Learning Intern* (`Dec 2026 – Present · Ongoing`)
+  - Currently participating in the Winter AI & Machine Learning Internship Program focusing on deep neural network training, model calibration, ablation benchmarking, and applied deployment pipelines.
 - **Context AI** — *Software Engineering Intern* (`Nov 2025 – Jan 2026`)
   - Engineered full-stack React.js and Node.js modules (reducing front-end page load latency by **28%**) and optimized MongoDB schema indexing for concurrent query workloads.
-- **Indian Institute of Computing and Technology (IICT)** — *AI & Machine Learning Intern* (`Dec 2026 – Jan 2027, Upcoming`)
-  - Selected for the competitive Winter AI & Machine Learning Internship Program focusing on deep neural network training, ablation benchmarking, and applied deployment pipelines.
 
 ---
 

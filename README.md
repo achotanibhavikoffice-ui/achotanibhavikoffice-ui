@@ -4,7 +4,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Bhavik%20Achotani-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ixNYTuQAAAAJ&hl=en)
 [![Portfolio](https://img.shields.io/badge/Portfolio-achotanibhavikoffice--ui.github.io-2563EB?logo=googlechrome&logoColor=white)](https://achotanibhavikoffice-ui.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhavik--achotani-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavik-achotani-94b4b4353)
-[![Scopus Q1/Q2](https://img.shields.io/badge/Scopus%20Q1%2FQ2-3%20Manuscripts%20Under%20Review-FF6C00)](https://achotanibhavikoffice-ui.github.io/#publications)
+[![Scopus Q1](https://img.shields.io/badge/Scopus%20Q1-3%20Elsevier%20Manuscripts%20Active-FF6C00)](https://achotanibhavikoffice-ui.github.io/#publications)
 [![Zenodo](https://img.shields.io/badge/Zenodo-DOI%2010.5281%2Fzenodo.24046115-024dad)](https://doi.org/10.5281/zenodo.24046115)
 [![SSRN](https://img.shields.io/badge/SSRN-Preprints%207670799%20%7C%207670718-1D4ED8)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799)
 
@@ -19,7 +19,7 @@ My research bridges **multimodal deep learning, Bayesian uncertainty calibration
 | Manuscript Title | Venue / Target Journal | Manuscript ID & Status | Open-Access Archive | Code & Live Demo |
 | :--- | :--- | :--- | :--- | :--- |
 | **NeuroSeg:** *A Bi-Hemispheric Spectral-Attention U-Net Workspace with Signed Distance Boundary Supervision, Bayesian Uncertainty Calibration, and Cross-Modal Neuro-Hematology Fusion* | *Engineering Applications of Artificial Intelligence* (Elsevier, Q1 Scopus) | **`EAAI-26-38523`** (`Submitted to Journal`) | [Zenodo: 24046115](https://doi.org/10.5281/zenodo.24046115) | [GitHub](https://github.com/achotanibhavikoffice-ui/NeuroSeg) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/neuroseg-demo) |
-| **DhanSathi:** *Equitable Offline-First Multilingual Access via Hybrid Retrieval-Augmented Generation, Deterministic Welfare Gating, and Clock-Skew-Bounded Synchronization* | *Universal Access in the Information Society* (Springer Nature, Q2 Scopus, SCIE/SSCI) | **`0c5f321c-8961-4eed-a773-cb755e18acbb`** (`Submitted / Technical Check`) | [SSRN: 7670799](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799) | [GitHub](https://github.com/achotanibhavikoffice-ui/Dhansathi) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/dhansathi) |
+| **DhanSathi:** *An Offline-First Neuro-Symbolic Decision-Support Architecture with Cross-Script Multilingual RAG, Deterministic Statutory Gating, and Skew-Bounded Synchronization* | *Data & Knowledge Engineering* (Elsevier, Q1 Scopus) | **`DATAK`** (`Submitted to Journal`) | [SSRN: 7670799](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799) | [GitHub](https://github.com/achotanibhavikoffice-ui/Dhansathi) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/dhansathi) |
 | **Quantx:** *An NSE Equity Paper-Trading Workspace with Boundary-Enforced Market Data, Depth-Based Local Order Matching, and Transactional SafePoint Recovery* | *Computers and Electrical Engineering* (Elsevier, Q1 Scopus) | **`COMPELECENG-D-26-12126`** (`Under Review`) | [SSRN: 7670718](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670718) | [GitHub](https://github.com/achotanibhavikoffice-ui/Paper_trade) · [Live Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/quantx-demo) |
 
 ---
@@ -36,7 +36,7 @@ My research bridges **multimodal deep learning, Bayesian uncertainty calibration
   - Built an offline-first multilingual Android companion (**English, Hindi, Marathi**) using Jetpack Compose, Room SQLite (**4.2ms local CRUD**), and timestamp-based **Last-Write-Wins (LWW)** Firestore synchronization for smallholder farmers.
   - Engineered an asynchronous FastAPI backend pairing **Groq LLaMA 3.3 70B** inference (**482–740ms latency**) with a deterministic statutory scheme rule gate, achieving **100% eligibility rule agreement** across central and Maharashtra subsidies.
   - Enforced strict **Pydantic JSON schema validation** with automated 1-retry error recovery (**100% schema validity**) for voice-to-ledger financial parsing and grounded RAG crop advisory across 10 major Maharashtra crops.
-  - 📄 **Submitted:** *Universal Access in the Information Society* (Springer Nature, Q2 Scopus; ID: **`0c5f321c-8961-4eed-a773-cb755e18acbb`**) · [SSRN: 7670799](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799) · 🚀 [Live Agri-AI Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/dhansathi)
+  - 📄 **Submitted:** *Data & Knowledge Engineering* (Elsevier, Q1 Scopus) · [SSRN: 7670799](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7670799) · 🚀 [Live Agri-AI Demo](https://huggingface.co/spaces/achotanibhavikoffice-ui/dhansathi)
 
 - 📈 **[Quantx](https://github.com/achotanibhavikoffice-ui/Paper_trade)** — *NSE Equity Paper-Trading & Discrete-Event Simulation Workspace* (`React 18, TypeScript, FastAPI, PostgreSQL 16, Redis 7, WebSockets`)
   - Architected a 4-tier NSE equity paper-trading workspace enforcing a strict **zero-order provider boundary** with big-endian binary feed decoding, event-time disorder filtering (**0.04ms ingest**), and stale-depth market-order guards.
